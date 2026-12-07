@@ -1,209 +1,179 @@
-# 👋 Hey, I'm Kimsun Ly!
+# 👋 Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm KimsunLy
 
-\<p align="center">   \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" width="100%" /> \</p>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-\<p align="center">   \<b>Computer Science Student | Backend Developer | IT Mentor\</b> \</p>
+## 📌 About Me
 
-\<p align="center">   \<a href="[https://github.com/KimsunLy](https://github.com/KimsunLy)">     \<img src="[https://img.shields.io/badge/GitHub-KimsunLy-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-KimsunLy-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/kimsun-ly-056008362](https://www.linkedin.com/in/kimsun-ly-056008362)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
-
-## 💡 About Me
-
-I'm a **Year 4 Computer Science student at the Royal University of Phnom Penh (RUPP)**, passionate about building reliable backend systems, exploring cloud infrastructure, and developing secure software solutions.
-
-Currently, I'm working as a **Backend Developer and IT Mentor at ANT**, where I contribute to web application development and continue strengthening my software engineering skills.
-
-My primary focus is becoming a strong **Backend Engineer**, with a long-term goal of specializing in **DevOps and Cloud Engineering**.
-
-I'm particularly interested in:
-
-- ⚙️ Backend Engineering & API Architecture
-- 🔐 Application Security & Secure Authentication
-- ☁️ DevOps, Cloud Infrastructure & Automation
-- 🛡️ DevSecOps & CI/CD Pipelines
-- 🤖 Artificial Intelligence & Machine Learning
-- 🏗️ System Design & Scalable Applications
-
-I believe in learning by building, experimenting, debugging, and understanding how things work under the hood.
-
----
+- 💻 **Backend Developer & IT Mentor at ANT**
+- 🎓 **Year 4 Computer Science Student** at Royal University of Phnom Penh (RUPP).
+- ⚙️ Focused on **Backend Engineering, API Development, and System Architecture**.
+- ☁️ Working toward specializing in **DevOps, Cloud Engineering, and DevSecOps**.
+- 🔐 Interested in Application Security, Secure Authentication, and Infrastructure Automation.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, RAG, and Computer Vision.
+- 🌱 I believe in learning by building, experimenting, debugging, and understanding systems from the ground up.
 
 ## 🚀 Featured Projects
 
-Here are some of the projects I'm building and contributing to.
+| Project | Description | Technologies |
+|---|---|---|
+| 🌾 **Srov Nimit** | AI-powered Digital Twin Smart Rice Farming platform for Cambodian agriculture. | Python, FastAPI, Next.js, PostgreSQL, CatBoost, Qdrant |
+| 🛒 **ANT-Template** | E-commerce platform with authentication, MFA, OAuth, and user management. | Node.js, Express, TypeScript, MySQL, Prisma |
+| 📝 **ANT-Form** | Dynamic form builder with role-based access control, MFA, and performance testing. | Node.js, Express, MySQL, k6 |
+| 🔐 **Secure E-commerce API** | Hands-on project exploring secure backend engineering and DevSecOps automation. | NestJS, TypeScript, Docker, GitHub Actions, AWS |
 
-### 🌾 Srov Nimit — Digital Twin Smart Rice Farming
+## 📊 GitHub Stats & Trophies
 
-An AI-powered digital farming platform designed to support climate-resilient rice farming in Cambodia without requiring physical in-field sensors.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kimsunly">
+    <img src="https://www.gitskins.com/api/section/stats?username=kimsunly&amp;theme=github-dark&amp;mode=dark" alt="KimsunLy's GitHub Stats" width="49%" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=kimsunly&amp;theme=nightowl&amp;hide_border=true&amp;cache_seconds=86400" alt="KimsunLy's GitHub Streak" width="49%" />
+</p>
 
-**Key components:**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=kimsunly&amp;theme=github-dark&amp;mode=dark" alt="Top Languages" />
+</p>
 
-- 🌱 Digital Twin & Rice Growth Monitoring
-- 🛰️ Satellite Imagery Analysis using Sentinel-2
-- 🤖 Machine Learning-based Rice Yield Prediction
-- 🧠 Khmer/English RAG Agricultural Assistant
-- 📸 AI-powered Rice Disease Detection
-- 📊 Agricultural Data Visualization
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=kimsunly&amp;theme=github-dark&amp;mode=dark" alt="KimsunLy's GitHub Trophies" />
+</p>
 
-**Technology Stack:**
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Next.js` `React` `TypeScript` `Tailwind CSS` `CatBoost` `MobileNetV3` `Qdrant` `Qwen`
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kimsunly&amp;theme=github-dark&amp;mode=dark" alt="KimsunLy's GitHub Activity" />
+</p>
 
-### 🛒 ANT-Template — E-commerce Platform
+## 🛠️ Languages & Tools
 
-A production-oriented e-commerce application focused on backend architecture, authentication, user management, and secure application development.
+> ## Programming Languages
 
-**Key components:**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
+</p>
 
-- 🔐 Authentication & Authorization
-- 🔑 Multi-Factor Authentication (MFA / TOTP)
-- 🌐 Google OAuth / OpenID Connect Integration
-- 👥 User Management & Role-Based Access Control
-- 🔗 Account Linking Architecture
-- 🛡️ Secure Access & Refresh Token Management
+> ## Frontend
 
-**Technology Stack:**
-`Node.js` `Express.js` `TypeScript` `MySQL` `Prisma` `OAuth 2.0` `OpenID Connect` `JWT`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
+</p>
 
-### 📝 ANT-Form — Dynamic Form Builder
+> ## Backend
 
-A dynamic form management platform inspired by Google Forms, designed for educational and organizational use.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
+</p>
 
-**Key components:**
+> ## Database
 
-- Dynamic Form Creation & Management
-- User and Staff Account Management
-- Role-Based Access Control
-- TOTP-based Multi-Factor Authentication
-- Backend API Development
-- Performance Testing with k6
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
+</p>
 
-**Technology Stack:**
-`Node.js` `Express.js` `MySQL` `JavaScript` `REST API` `k6`
+> ## AI & Machine Learning
 
-### 🔐 Secure E-commerce API — DevSecOps Learning Project
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" />
+</p>
 
-A hands-on engineering project focused on building a secure backend application and integrating security into the software delivery lifecycle.
+> ## DevOps & Cloud
 
-**Learning objectives:**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
+</p>
 
-- Secure Authentication & Authorization
-- OAuth 2.0 / OpenID Connect
-- API Security & Threat Modeling
-- Docker Containerization
-- CI/CD Automation
-- Dependency & Secret Scanning
-- Cloud Infrastructure and Deployment
+> ## Tools
 
-**Technology Stack:**
-`NestJS` `TypeScript` `Docker` `GitHub Actions` `AWS` `DevSecOps`
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
+</p>
 
----
+## 📚 Currently Learning
 
-## 🛠️ Technology Stack
+- ⚙️ **Backend Engineering:** TypeScript, NestJS, API Architecture, System Design.
+- 🔐 **Cybersecurity:** OWASP, OAuth 2.0, OpenID Connect, JWT, Web Penetration Testing.
+- ☁️ **DevOps & Cloud:** Linux, Docker, Kubernetes, AWS.
+- 🛡️ **DevSecOps:** CI/CD, Security Automation, Vulnerability Scanning.
+- 🤖 **AI/ML:** RAG, Computer Vision, Predictive Modeling.
 
-### Programming Languages
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=ts,js,python,java,cpp](https://skillicons.dev/icons?i=ts,js,python,java,cpp)" /> \</p>
-
-### Backend Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi](https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi)" /> \</p>
-
-- RESTful API Development
-- Authentication & Authorization
-- OAuth 2.0 / OpenID Connect
-- JWT & Multi-Factor Authentication
-- Object-Oriented Programming
-- API Validation & Error Handling
-
-### Databases & Data Management
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,prisma](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,prisma)" /> \</p>
-
-### Frontend Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite)" /> \</p>
-
-### AI & Machine Learning
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow](https://skillicons.dev/icons?i=python,pytorch,tensorflow)" /> \</p>
-
-- Machine Learning & Predictive Modeling
-- Computer Vision
-- Retrieval-Augmented Generation (RAG)
-- Vector Databases
-- AI-powered Applications
-
-### DevOps, Cloud & Security
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,linux,nginx,githubactions,jenkins](https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,linux,nginx,githubactions,jenkins)" /> \</p>
-
-- Linux & Bash Fundamentals
-- Docker & Containerization
-- CI/CD Pipeline Automation
-- Cloud Infrastructure Fundamentals
-- Application Security
-- DevSecOps Practices
-- Networking Fundamentals
-
-### Developer Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vim](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vim)" /> \</p>
-
----
-
-## 📚 Currently Learning & Improving
-
-My current learning priorities are:
-
-| Area                  | Focus                                              |
-| --------------------- | -------------------------------------------------- |
-| Backend Engineering   | TypeScript, NestJS, Architecture, System Design    |
-| Application Security  | OWASP, OAuth, JWT, Web Penetration Testing         |
-| DevOps & Cloud        | Linux, Docker, AWS, Kubernetes                     |
-| DevSecOps             | CI/CD, Security Automation, Vulnerability Scanning |
-| AI & Machine Learning | RAG, Computer Vision, Predictive Modeling          |
-
-**My engineering roadmap:**
+**My Engineering Roadmap:**
 
 `Backend Engineering` → `System Design` → `DevOps & Cloud` → `DevSecOps`
 
----
+## 🎓 Education & Experience
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KimsunLy&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=KimsunLy\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-streak-stats.demolab.com?user=KimsunLy&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.demolab.com?user=KimsunLy\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KimsunLy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KimsunLy\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=KimsunLy&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=KimsunLy\&theme=tokyo-night\&hide_border=true)" /> \</p>
-
----
-
-## 🎓 Education & Professional Experience
-
-- 🎓 **Royal University of Phnom Penh (RUPP)** — Computer Science, Year 4
-- 💻 **ANT — Backend Developer & IT Mentor**
-- 🚀 Participating in software engineering projects and practical development.
-- 📚 Continuously developing expertise in backend engineering, cybersecurity, and cloud technologies.
-
----
+- 🎓 Computer Science — Royal University of Phnom Penh (RUPP).
+- 💻 Backend Developer & IT Mentor — ANT.
+- 🚀 Building practical software engineering projects and exploring secure system architecture.
 
 ## 🌍 Beyond Coding
 
-- 🏋️ Fitness & Gym
+- 🏋️ Gym & Fitness
 - 🎮 Gaming
 - 🎵 Music
 - 🎬 Video Editing & Content Creation
 - 📖 Technology Research & Continuous Learning
 
----
+## 🔗 Connect with Me
 
-## 🤝 Connect With Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/kimsun-ly-056008362" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;" />
+  </a>
+  <a href="https://www.facebook.com/kimsun.ly.2025" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/0866FF" alt="Facebook" width="40" height="40" style="margin: 0 8px;" />
+  </a>
+  <a href="https://www.instagram.com/kimsun_ly" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="40" height="40" style="margin: 0 8px;" />
+  </a>
+  <a href="https://www.youtube.com/@KimsunLy-n9i" target="_blank">
+    <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="40" height="40" style="margin: 0 8px;" />
+  </a>
+  <a href="https://medium.com/@kimsunly.49" target="_blank">
+    <img src="https://cdn.simpleicons.org/medium/FFFFFF" alt="Medium" width="40" height="40" style="margin: 0 8px;" />
+  </a>
+  <a href="https://t.me/Kimsun_Ly" target="_blank">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" width="40" height="40" style="margin: 0 8px;" />
+  </a>
+</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/kimsun-ly-056008362](https://www.linkedin.com/in/kimsun-ly-056008362)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.facebook.com/kimsun.ly.2025](https://www.facebook.com/kimsun.ly.2025)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/kimsun_ly](https://www.instagram.com/kimsun_ly)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://www.youtube.com/@KimsunLy-n9i](https://www.youtube.com/@KimsunLy-n9i)">     \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a>   \<a href="[https://medium.com/@kimsunly.49](https://medium.com/@kimsunly.49)">     \<img src="[https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/Medium-000000?style=for-the-badge\&logo=medium\&logoColor=white)" />   \</a>   \<a href="[https://t.me/Kimsun_Ly](https://t.me/Kimsun_Ly)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />   \</a> \</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=kimsunly&amp;theme=github-dark&amp;mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kimsunly&amp;theme=github-dark&amp;mode=dark" />
+  <img alt="KimsunLy's GitHub Activity" src="https://www.gitskins.com/api/section/heatmap?username=kimsunly&amp;theme=github-dark&amp;mode=dark" />
+</picture>
 
----
+<div align="center">
+  <!---->
+</div>
 
-\<p align="center">   \<i>"Build with purpose. Learn by doing. Secure by design. Automate everything."\</i> \</p>
-
-\<p align="center">   ⭐ Thanks for visiting my GitHub profile! Feel free to explore my projects and connect with me. \</p>
+<p align="center">
+  <sub>KimsunLy · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kimsunly">GitSkins</a></sub>
+</p>
